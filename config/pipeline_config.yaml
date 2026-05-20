@@ -1,0 +1,23 @@
+# Pipeline configuration.
+# Edit this file to change months ingested or paths without touching code.
+
+months_to_ingest:
+  - "2024-01"
+  - "2024-02"
+  - "2024-03"
+
+paths:
+  raw:    "data/raw"
+  silver: "data/silver"
+  gold:   "data/gold"
+
+database:
+  host: postgres
+  port: 5432
+  user: airflow
+  password: airflow
+  database: analytics_db
+
+spark:
+  shuffle_partitions: 32
+  timezone: UTC

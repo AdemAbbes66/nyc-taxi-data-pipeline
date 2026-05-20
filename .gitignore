@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data (do not commit raw or processed data)
+data/raw/*
+data/silver/*
+data/gold/*
+!data/raw/.gitkeep
+!data/silver/.gitkeep
+!data/gold/.gitkeep
+
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
